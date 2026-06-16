@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "name": "sample_oslo_boroughs",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "borough_code": "02",
+        "borough_name": "Gamle Oslo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.7600, 59.8850],
+            [10.8200, 59.8850],
+            [10.8200, 59.9250],
+            [10.7600, 59.9250],
+            [10.7600, 59.8850]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "borough_code": "03",
+        "borough_name": "Grünerløkka"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.7400, 59.9250],
+            [10.7900, 59.9250],
+            [10.7900, 59.9550],
+            [10.7400, 59.9550],
+            [10.7400, 59.9250]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "borough_code": "04",
+        "borough_name": "St. Hanshaugen"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.7150, 59.9150],
+            [10.7400, 59.9150],
+            [10.7400, 59.9450],
+            [10.7150, 59.9450],
+            [10.7150, 59.9150]
+          ]
+        ]
+      }
+    }
+  ]
+}

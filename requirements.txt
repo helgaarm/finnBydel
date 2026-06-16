@@ -1,0 +1,6 @@
+fastapi>=0.115
+geopandas>=0.14
+shapely>=2.0
+uvicorn>=0.30
+httpx>=0.27
+pytest>=8.0

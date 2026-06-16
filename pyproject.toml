@@ -1,0 +1,21 @@
+[project]
+name = "finn-bydel"
+version = "0.1.0"
+description = "Resolve Norwegian addresses to Oslo boroughs using address coordinates and GeoJSON boundaries."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "geopandas>=0.14",
+    "shapely>=2.0",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+test = [
+    "httpx>=0.27",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
